@@ -23,6 +23,11 @@ This is a Streamlit-based dashboard application for analyzing marketing performa
 - Pandas
 - Plotly
 
+## Live Demo
+
+You can access the deployed dashboard here:  
+[Marketing Intelligence Dashboard](https://eldhoalias72-marketing-intelligence-dashboard-home-j2k6eq.streamlit.app/)
+
 ### Installation
 
 1. Clone the repository:
